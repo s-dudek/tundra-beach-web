@@ -12,11 +12,11 @@
   "pegel": {
     "messstelle": "Lienz",
     "gewaesser": "Isel",
-    "stand": "2026-12-03T04:00:00.000Z",
-    "wasserstand_cm": 189.3,
+    "stand": "2026-12-04T05:15:00.000Z",
+    "wasserstand_cm": 190.6,
     "tendenz": 0,
     "wassertemperatur": -0.1,
-    "wassertemperatur_stand": "2026-12-03T04:00:00.000Z"
+    "wassertemperatur_stand": "2026-12-04T05:15:00.000Z"
   },
   "quellen": {
     "wetter": "Open-Meteo.com",
