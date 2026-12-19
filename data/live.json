@@ -1,22 +1,22 @@
 {
   "wetter": {
-    "stand": "2026-12-19T11:30:00.000Z",
-    "temperatur": 2.7,
-    "gefuehlt": 0.4,
-    "feuchte": 86,
+    "stand": "2026-12-19T16:30:00.000Z",
+    "temperatur": 3,
+    "gefuehlt": 0.5,
+    "feuchte": 82,
     "niederschlag": 0,
-    "wind": 1.5,
+    "wind": 3,
     "windrichtung": 256,
-    "code": 3
+    "code": 2
   },
   "pegel": {
     "messstelle": "Lienz",
     "gewaesser": "Isel",
-    "stand": "2026-12-19T11:30:00.000Z",
-    "wasserstand_cm": 194.6,
-    "tendenz": -1,
+    "stand": "2026-12-19T16:30:00.000Z",
+    "wasserstand_cm": 189.4,
+    "tendenz": 0,
     "wassertemperatur": 4.3,
-    "wassertemperatur_stand": "2026-12-19T11:30:00.000Z"
+    "wassertemperatur_stand": "2026-12-19T16:30:00.000Z"
   },
   "quellen": {
     "wetter": "Open-Meteo.com",
