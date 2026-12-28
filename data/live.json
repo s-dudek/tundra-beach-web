@@ -1,13 +1,13 @@
 {
   "wetter": {
-    "stand": "2026-12-27T21:15:00.000Z",
-    "temperatur": 1.5,
-    "gefuehlt": -1.2,
-    "feuchte": 77,
+    "stand": "2026-12-28T01:30:00.000Z",
+    "temperatur": -1.4,
+    "gefuehlt": -4.2,
+    "feuchte": 94,
     "niederschlag": 0,
-    "wind": 1.8,
-    "windrichtung": 53,
-    "code": 2
+    "wind": 2.2,
+    "windrichtung": 351,
+    "code": 3
   },
   "pegel": {
     "messstelle": "Lienz",
