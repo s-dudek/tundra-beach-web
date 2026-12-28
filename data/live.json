@@ -1,12 +1,12 @@
 {
   "wetter": {
-    "stand": "2026-12-28T01:30:00.000Z",
-    "temperatur": -1.4,
-    "gefuehlt": -4.2,
-    "feuchte": 94,
+    "stand": "2026-12-28T09:30:00.000Z",
+    "temperatur": 1.8,
+    "gefuehlt": -0.6,
+    "feuchte": 78,
     "niederschlag": 0,
-    "wind": 2.2,
-    "windrichtung": 351,
+    "wind": 0.4,
+    "windrichtung": 90,
     "code": 3
   },
   "pegel": {
